@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "experiments": [
+    {
+      "experiment_id": "synthetic-tooling-example",
+      "description": "Synthetic task inventory for demonstrating local bookkeeping; no model or benchmark has been run.",
+      "seed": 42,
+      "training_repositories": ["synthetic/training-repo"],
+      "evaluation_groups": {
+        "development": {
+          "synthetic/development-repo": ["demo-task-1", "demo-task-2"]
+        },
+        "holdout": {
+          "synthetic/holdout-repo": ["demo-task-3"]
+        }
+      },
+      "notes": "Replace these synthetic identifiers with a preregistered local task inventory after verifying competition data and rules. Baseline research tooling only."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+temperature: 0.1
+top_p: 0.95
+max_output_tokens: 16384
+seed: 20261006
+thinking_config:
+  include_thoughts: true
+  thinking_budget: 4096
